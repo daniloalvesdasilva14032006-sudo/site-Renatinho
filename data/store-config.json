@@ -1,0 +1,56 @@
+{
+  "name": "Kiko e Kika",
+  "fullName": "Kiko e Kika — Roupas Infantis, Bebê & Brinquedos",
+  "tagline": "Roupas Infantis, Bebê & Brinquedos",
+  "logoUrl": "/images/logo-kiko-e-kika-wide.png",
+  "primaryColor": "#E5AC12",
+  "primaryColorDark": "#C48B00",
+  "domain": "kikoekika.com.br",
+  "email": "atendimento@kikoekika.com.br",
+  "whatsapp": "(11) 94465-9630",
+  "cnpj": "48.321.910/0001-74",
+  "address": "São Paulo - SP",
+  "pixKey": "11944659630",
+  "pixDiscountPercent": 10,
+  "boletoDiscountPercent": 5,
+  "maxInstallments": 10,
+  "minInstallmentValue": 29.9,
+  "freeShippingThreshold": 199.9,
+  "promoStripText": "GANHE 10% OFF NA 1ª COMPRA COM O CUPOM BEMVINDO10 • PIX COM +10% DE DESCONTO",
+  "promoStripCoupon": "BEMVINDO10",
+  "heroSlides": [
+    {
+      "id": "hero-1",
+      "eyebrow": "COLEÇÃO BEBÊ & ENXOVAL 100% ALGODÃO",
+      "title": "CONFORTO PURO PARA OS PRIMEIROS PASSOS",
+      "subtitle": "Bodies em algodão egípcio, macacões em tricot orgânico e saídas de maternidade com +10% OFF no Pix.",
+      "ctaLabel": "Comprar Moda Bebê",
+      "ctaHref": "/categoria/bebe",
+      "secondaryLabel": "Ver Enxoval",
+      "secondaryHref": "/categoria/enxoval",
+      "image": "/images/hero-baby-fashion.jpg"
+    },
+    {
+      "id": "hero-2",
+      "eyebrow": "NOVA COLEÇÃO INFANTIL • 2 A 12 ANOS",
+      "title": "ESTILO E ENERGIA PARA BRINCAR O DIA TODO",
+      "subtitle": "Conjuntos esportivos, vestidos em linho e tênis ultraleves de calce fácil em até 10x sem juros.",
+      "ctaLabel": "Explorar Infantil",
+      "ctaHref": "/categoria/infantil",
+      "secondaryLabel": "Ver Calçados",
+      "secondaryHref": "/categoria/calcados",
+      "image": "/images/hero-kids-collection.jpg"
+    },
+    {
+      "id": "hero-3",
+      "eyebrow": "ABA EXCLUSIVA DE BRINQUEDOS • SELO INMETRO",
+      "title": "BRINQUEDOS QUE DESPERTAM A IMAGINAÇÃO",
+      "subtitle": "Linha Montessori em madeira, blocos criativos, pistas racing e pelúcias 0+ meses com até 40% OFF.",
+      "ctaLabel": "Ir para Brinquedos",
+      "ctaHref": "/brinquedos",
+      "secondaryLabel": "Educativos",
+      "secondaryHref": "/categoria/educativos",
+      "image": "/images/hero-toys-world.jpg"
+    }
+  ]
+}

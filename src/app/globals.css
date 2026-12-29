@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand: #e5ac12;
+  --color-brand-dark: #c48b00;
+  --color-brand-ink: #18181b;
+  --color-brand-text: #9a6b00;
+  --color-brand-soft: #fef8e2;
+  --color-surface: #f4f4f5;
+  --color-surface-hover: #ebebee;
+  --color-ink: #1a1a1a;
+  --color-muted: #666666;
+  --color-success-bg: #dcfce7;
+  --color-success-text: #15803d;
+  --color-teal: #0f766e;
+  --color-teal-soft: #f0fdfa;
+  --font-sans: var(--font-plus-jakarta), "Inter", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+body {
+  background-color: #ffffff;
+  color: #1a1a1a;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.card-perspective {
+  perspective: 1100px;
+}
+.card-inner {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-style: preserve-3d;
+}
+.card-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+.card-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.card-face-back {
+  transform: rotateY(180deg);
+}
